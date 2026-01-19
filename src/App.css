@@ -1,0 +1,76 @@
+/**
+ * @fileoverview Application-Specific Styles
+ * 
+ * CSS styles specific to the React Flow application components.
+ * These styles complement the global styles and provide app-specific
+ * styling for logos, animations, and component-level layouts.
+ * 
+ * Note: This file contains default Vite/React styles that can be
+ * customized or replaced with application-specific styles.
+ * 
+ * @author React Flow Project
+ * @created 2026-01-18
+ */
+
+/* Root container styling for centered app layout */
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+/* Logo styling with hover effects and transitions */
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter; /* Optimize for transform animations */
+  transition: filter 300ms;
+}
+
+/* Hover effects for logo elements */
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+/* Logo spinning animation keyframes */
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Respect user's reduced motion preferences */
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+/* This makes the selection area visible */
+.react-flow__selection {
+  background: rgba(59, 88, 63, 0.2) !important;
+  border: 1px dashed rgb(114, 133, 161) !important;
+  z-index: 1000;
+}
+
+/* Change cursor to a crosshair so you know you're in 'select mode' */
+.react-flow__pane.selection {
+  cursor: crosshair !important;
+}
+
